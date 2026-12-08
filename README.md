@@ -3,7 +3,7 @@
 KCAD-MV (Korean Cultural Artifact Dataset, Multi-View) is a multi-view image dataset of 18 replicas of Korean cultural artifacts. All artifacts were captured with one acquisition system and one protocol: the camera and a uniform black backdrop orbit the artifact on a rotating arm, and the artifact itself stays still. Each capture covers a full 360° orbit at 3,840 × 2,160 pixels.
 
 - 18 artifacts in five material categories: metal, wood, stone, ceramic, and fish skin
-- 4,488 curated 4K images (154 to 430 per artifact)
+- 4,264 curated 4K images (154 to 430 per artifact)
 - Structure-from-Motion camera poses (COLMAP) for every artifact
 - Standard novel-view-synthesis split: every eighth image (indices 0, 8, 16, …, sorted by file name) is a test view, and the rest are training views
 
@@ -27,9 +27,9 @@ KCAD-MV (Korean Cultural Artifact Dataset, Multi-View) is a multi-view image dat
 | 14 | Metal type | Metal | 155 |
 | 15 | Fish-type clasp | Metal | 338 |
 | 16 | Locker-type clasp | Metal | 430 |
-| 17 | Amulet plaque | Wood | 380 |
+| 17 | Amulet plaque | Wood | 156 |
 | 18 | Gold-repaired cup | Ceramic | 167 |
-| | **Total** | | **4,488** |
+| | **Total** | | **4,264** |
 
 ## Download
 
